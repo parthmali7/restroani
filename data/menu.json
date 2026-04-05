@@ -1,0 +1,94 @@
+[
+  
+  {
+    "id": 1,
+    "name": "Chicken Lucknowi Biryani",
+    "category": "main",
+    "price": 399,
+    "description": "Succulent chicken marinated in Awadhi spices, layered with aromatic rice and cooked to perfection using the traditional dum method.",
+    "image": "assets/images/biryani1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Hyderabadi Kachchi Biryani",
+    "category": "main",
+    "price": 549,
+    "description": "Raw marinated mutton layered with partially cooked rice, sealed and slow-cooked for hours. A royal delicacy with intense flavors.",
+    "image": "assets/images/biryani2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Vegetable Nawabi Biryani",
+    "category": "main",
+    "price": 329,
+    "description": "Mixed vegetables and paneer cooked with aromatic spices, layered with saffron-infused basmati rice. A vegetarian's delight.",
+    "image": "assets/images/biryani3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Prawn Malabari Biryani",
+    "category": "main",
+    "price": 599,
+    "description": "Fresh prawns marinated in coastal spices, layered with rice and cooked with coconut milk and curry leaves.",
+    "image": "assets/images/biryani4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Galouti Kebab",
+    "category": "starter",
+    "price": 449,
+    "description": "Melt-in-mouth minced lamb kebabs with 160 spices, a legendary specialty of Lucknow. Served with ulte tawa ka paratha.",
+    "image": "assets/images/starter1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Kakori Kebab",
+    "category": "starter",
+    "price": 399,
+    "description": "Silky smooth minced lamb kebabs grilled on skewers, seasoned with cardamom, mace, and saffron. A royal Awadhi appetizer.",
+    "image": "assets/images/starter2.jpg"
+  },
+  
+  {
+    "id": 7,
+    "name": "Nihari Gosht",
+    "category": "main",
+    "price": 529,
+    "description": "Slow-cooked mutton stew in rich, aromatic gravy with bone marrow. Traditionally eaten for breakfast with tandoori naan.",
+    "image": "assets/images/main1.jpg"
+  },
+  
+  {
+    "id": 10,
+    "name": "Paneer Pasanda",
+    "category": "main",
+    "price": 379,
+    "description": "Cottage cheese stuffed with nuts and raisins, cooked in rich tomato-cream gravy. A vegetarian royal specialty.",
+    "image": "assets/images/main2.jpg"
+  },
+
+  {
+    "id": 11,
+    "name": "Kulfi Falooda",
+    "category": "desserts",
+    "price": 149,
+    "description": "Traditional dense ice cream made with reduced milk, cardamom, and pistachios. Served with vermicelli and rose syrup.",
+    "image": "assets/images/dessert1.jpeg"
+  },
+  {
+    "id": 12,
+    "name": "Shahi Tukda",
+    "category": "desserts",
+    "price": 179,
+    "description": "Fried bread pieces soaked in rabri (thickened milk) and garnished with dry fruits, saffron, and edible silver leaf.",
+    "image": "assets/images/dessert2.jpeg"
+  },
+  {
+    "id": 13,
+    "name": "Gulab Jamun",
+    "category": "desserts",
+    "price": 129,
+    "description": "Soft milk-solid dumplings deep-fried and soaked in fragrant rose-cardamom sugar syrup. Served warm with a scoop of vanilla.",
+    "image": "assets/images/dessert3.jpeg"
+  }
+]

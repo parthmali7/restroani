@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anirudha's Kitchen</title>
+<!-- font  -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins" rel="stylesheet">
+ 
+
+     <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+        <div class="container nav-container">
+
+            <!-- Logo -->
+            <a href="#" class="logo">AL<span>.</span></a>
+            
+            <!-- Navigation links -->
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Our Story</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Desktop actions -->
+            <div class="nav-actions">
+
+                <!-- Book table button -->
+                <a href="#contact" class="btn btn-sm primary">Book a Table</a>
+
+                <!-- Mobile navigation toggle -->
+                <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+<!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content container">
+                <span class="hero-badge">Est. 2026</span>
+                <h1 class="hero-title">Welcome to Anirudha's Kitchen  </h1>
+                <p class="hero-subtitle">
+                   At Anirudha’s Kitchen, every dish tells a story of taste, tradition, and togetherness. Step in for delicious food, a relaxing atmosphere, and flavors that keep you coming back.
+                </p>
+
+                <!-- Hero buttons -->
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn primary">Explore Menu</a>
+                    <a href="#about" class="btn outline">Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section id="about" class="section about reveal">
+            <div class="container">
+                <div class="about-grid">
+
+                    <!-- About image -->
+                    <div class="about-image-wrapper">
+                        <!-- <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" -->
+                        <!-- <img src="https://mediawtravel.s3.ap-southeast-1.amazonaws.com/wp-content/uploads/2023/02/29162139/30.276.6-Anantara-Plaza-Nice-Hotels-Presidential-Suite-Balcony.jpg" -->
+                         <img src="img/img2.png"
+                             alt="Exquisite Dish"
+                             class="main-img">
+
+                        <!-- Experience badge -->
+                        <div class="experience-badge">
+                            <span class="num">5+</span>
+                            <span class="txt">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+
+                    <!-- About text -->
+                    <div class="about-text">
+                        <span class="sub-heading">Fine Dining Experience</span>
+                        <h2 class="section-title">Our Culinary Journey</h2>
+                        <p>
+                            The culinary journey of Anirudha’s Kitchen began with a simple belief—that great food has the power to bring people together. Inspired by traditional flavors and modern tastes, our journey is rooted in passion, patience, and love for honest cooking. Every recipe is carefully crafted, every ingredient thoughtfully chosen, and every dish served with pride. What started as a dream continues as a promise of quality, warmth, and unforgettable flavors.
+                        </p>
+                        <p>
+                            Located in the heart of Kolhapur, we pride ourselves on exceptional service and a warm atmosphere.
+                        </p>
+                        <a href="#menu" class="btn-text" style="color: blue;">
+                            Discover our specialties <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MENU SECTION ================= -->
+        <section id="menu" class="section-light reveal">
+            <div class="container">
+
+                <!-- Section header -->
+                <div class="section-header">
+                    <span class="sub-heading">Selection</span>
+                    <h2 class="section-title">Anirudha's Kitchen</h2>
+                </div>
+
+                <!-- Search input -->
+                <div class="menu-search">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Search dishes..."
+                        aria-label="Search menu"
+                    />
+                </div>
+
+                <!-- Category filters -->
+                <div class="filter-group">
+                    <button class="filter-btn active" data-category="all">All Dishes</button>
+                    <button class="filter-btn" data-category="starter">Starters</button>
+                    <button class="filter-btn" data-category="main">Main Course</button>
+                    <button class="filter-btn" data-category="desserts">Desserts</button>
+                </div>
+
+                <!-- Menu items container (JS renders here) -->
+                <div class="menu-grid" id="menuContainer"></div>
+
+            </div>
+        </section>
+</main>
+              
+    
+    
+</body>
+<!-- ================= FOOTER ================= -->
+    <footer class="footer reveal">
+        <div class="container footer-grid">
+
+            <!-- Brand info -->
+            <div class="footer-brand">
+                <h2 class="logo">AL<span>.</span></h2>
+                <p>Crafting moments through flavor since 2026.</p>
+
+                <!-- Social icons -->
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer links -->
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="#about">About Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Reservations</a>
+            </div>
+
+            <!-- Contact info -->
+            <div class="footer-contact" id="contact">
+                <h4>Visit Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Tarabai Park, Kolhapur, Maharastra 416005 </p>
+                <p><i class="fas fa-phone"></i> +91 9625548204</p>
+                <p><i class="fas fa-envelope"></i> anirudhasskitchen@gmail.com  </p>
+                <p><i><a href="" target="_blank">📷 Instagram</a></i></p>
+            </div>
+
+        </div>
+
+        <!-- Footer bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Delicious Bites. Designed with Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+ <!-- Bolok a table modal -->
+<section>
+    <div class="modal" id="bookTableModal">
+        <div class="modal-content">
+
+            <!-- close modal -->
+            <button class="modal-close" id="closeBookTable">&times;</button>
+
+                <h2>Book a Table</h2>
+
+                <!--  Booking From -->
+                  <form class="booking-form">
+                    <input type="text" placeholder="Full Name" required />
+                    <input type="tel" placeholder="Mobile Number" required />
+                    <input type="date" required />
+                    <input type="time" required />
+
+                    <select required>
+                        <option value="">Guest</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>4</option>
+                        <option>6+</option>
+                    </select>
+
+                        <button type="submit" class="btn primary">Confirm Booking</button>
+                  </form>  
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= ORDER MODAL ================= -->
+
+<div class="modal" id="orderModal">
+    <div class="modal-content order-modal">
+
+        <!-- close modal -->
+         <button class="modal-close" id="closeOrder">&times;</button>
+
+         <!-- selected items details -->
+          <h2 class="order-title" id="orderItemName"></h2>
+          <p class="order-price" id="orderItemPrice"></p>
+
+            <!-- quantity controls -->
+             <div class="quantity-control">
+                <button class="qty-btn" id="decreaseQty">-</button>
+                <input type="number" id="orderQty" value="1" min="1" />
+                <button class="qty-btn" id="increaseQty">+</button>
+            </div>
+
+            <!-- Add to cart -->
+            <button class="btn primary full-width" id="addToCartBtn">Add to Cart</button>
+        </div>
+    </div>
+    <!-- ================= DESIGNER INTRO MODAL ================= -->
+ <div class="modal" id="designerModal">
+    <div class="modal-content designer-modal">
+
+        <!-- Close button -->
+        <button class="modal-close" id="closeDesignerModal">&times;</button>
+     <!-- Designer image -->
+<img
+    src="assets/images/img4.jpeg"
+    alt="Website Designer"
+    class="designer-img"
+    />
+    <!-- Designer message -->
+    <h2 class="designer-title">Hello </h2>
+    <p class="designer-text">
+        I am, <strong>Anirudha Lad 👋</strong>, created this Website with passion, thoughtful design, and well-structured code.
+    </p>
+     </div>
+ </div>
+
+
+
+
+    <script type="module" src="js/script.js"></script>
+</html>
